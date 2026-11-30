@@ -281,3 +281,35 @@
 ## 2026-11-26
 
 - 2026-11-26: SESSION MISSING — Thursday, not a known NSE holiday, but zero GitHub Actions runs fired all day (checked at 16:16 IST): none of the 4 scheduled cron triggers nor a push trigger started paper.yml, unlike prior holidays where it still ran and logged "no candles today". No report, options CSV, journal, or log for this date — a pure infrastructure gap (out of scope to fix here); journal/review/lab numbers unchanged from 2026-11-25. FINAL_REPORT.md already filed on 2026-11-23.
+
+## 2026-11-27
+
+- Session status: the "market closed for today" false-closed bug (seen 2026-10-30 to 11-20)
+  recurred for this day — 4 log lines, no report, no entries. Note: the bot itself did run on
+  2026-11-26 too (options CSV + log for that date exist now that this run pulled the latest
+  commits), so the "zero GitHub Actions runs" read in the 2026-11-26 section above was based on
+  data not yet pulled at the time; not editing that section, just flagging it here. journal.csv
+  unchanged at 5 trades/3 days.
+- Real-price straddle: DTE 4 (expiry 12-01) strike 25850: +Rs 3,438/lot (CE held, PE stopped
+  10:35). DTE 11 (expiry 12-08) strike 25850: +Rs 2,585/lot (CE held, PE stopped 11:20). Running
+  total now 46 day×expiry samples, net +Rs 56,751/lot, 32/46 green (70%); worst day -Rs 8,191
+  (2026-11-26, newly visible this run).
+- Observation: sample size still not meaningful per DTE bucket (2-5 days each); aggregate
+  direction unchanged from prior entries.
+
+## 2026-11-30
+
+- Session status: normal session, 1/3 setups taken. Trade: 10:30 NIFTY01DEC25800CE LONG, entry
+  119.44, exit 176.25 (target 2), Rs +3,622 (+2.6R, TREND RUN — broke out and ran to T2, worst
+  point -0.5R).
+- review.py --all (now 6 trades/4 days): net Rs 3,938, win rate 50%, avg +0.49R, green days 3/4,
+  max drawdown Rs 1,854, best day Rs 3,622, worst day Rs -1,854. Still far short of the 30+
+  trades review.py says are needed before touching any rule.
+- Real-price straddle: DTE 1 (expiry 12-01) strike 25800: +Rs 2,721/lot (CE stopped 12:10, PE
+  held). DTE 8 (expiry 12-08) strike 25800: +Rs 479/lot (CE stopped 13:15, PE held). Running
+  total now 48 day×expiry samples, net +Rs 59,951/lot, 34/48 green (71%); worst day still -Rs
+  8,191 (2026-11-26).
+- Observation: both new straddle samples positive; the bot's own trades remain too few (6
+  trades/4 days) to say anything about edge. Sample size: not yet meaningful at the per-bucket
+  level (2-5 days per DTE bucket). FINAL_REPORT.md already filed on 2026-11-23; no change to its
+  conclusions.

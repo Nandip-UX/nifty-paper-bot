@@ -313,3 +313,17 @@
   trades/4 days) to say anything about edge. Sample size: not yet meaningful at the per-bucket
   level (2-5 days per DTE bucket). FINAL_REPORT.md already filed on 2026-11-23; no change to its
   conclusions.
+
+## 2026-12-01
+
+- Normal session, 2/3 setups taken, both losers: 11:30 NIFTY08DEC25900PE SHORT -Rs 1,568 (false
+  breakout, chased 1.9 ATR past EMA21); 13:50 NIFTY08DEC25950PE SHORT -Rs 1,419 (reversed before
+  T1). Day net -Rs 2,987 — new worst single day for the bot. journal.csv now 8 trades/5 days:
+  net Rs 951, win rate 38%, avg +0.11R, green days 3/5, max drawdown Rs 2,987, best day Rs
+  3,622, worst day Rs -2,987 (today). Still far short of the 30+ trades needed before touching
+  any rule. Real-price straddle: DTE 0 (today's own expiry) strike 26000: -Rs 3,141/lot (CE
+  stopped 09:25, PE stopped 10:20 — both legs lost); DTE 7 (expiry 12-08) strike 26000: +Rs
+  1,252/lot (CE held, PE held). Running total now 50 day×expiry samples, net +Rs 59,260/lot,
+  35/50 green (70%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed
+  on 2026-11-23; no change to its conclusions. Sample size still not yet meaningful per DTE
+  bucket (2-5 days each).

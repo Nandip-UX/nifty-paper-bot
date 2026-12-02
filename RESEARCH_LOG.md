@@ -327,3 +327,16 @@
   35/50 green (70%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed
   on 2026-11-23; no change to its conclusions. Sample size still not yet meaningful per DTE
   bucket (2-5 days each).
+
+## 2026-12-02
+
+- Normal session, 2/3 setups taken, both losers: 11:50 NIFTY08DEC25650PE SHORT -Rs 1,235
+  (reversed before T1, entry chased 1.9 ATR past EMA21); 14:10 same contract SHORT -Rs 742 (no
+  follow-through, weak trend, afternoon entry). Day net -Rs 1,977. journal.csv now 10 trades/6
+  days: net Rs -1,026, win rate 30%, avg -0.08R, green days 3/6, max drawdown Rs 4,964, best day
+  Rs 3,622, worst day Rs -2,987 (2026-12-01). Still far short of the 30+ trades needed before
+  touching any rule. Real-price straddle: DTE 6 (expiry 12-08) strike 25700: -Rs 1,373/lot (CE
+  held, PE stopped 10:45); DTE 13 (expiry 12-15) strike 25750: +Rs 418/lot (CE held, PE held).
+  Running total now 52 day×expiry samples, net +Rs 58,304/lot, 36/52 green (69%); worst day
+  still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to
+  its conclusions. Sample size still not yet meaningful per DTE bucket (2-5 days each).

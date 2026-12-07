@@ -366,3 +366,11 @@
   Running total now 56 day×expiry samples, net +Rs 52,494/lot, 38/56 green (68%); worst day
   still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to
   its conclusions. Sample size still not yet meaningful per DTE bucket (2-6 days each).
+
+## 2026-12-07
+
+- 2026-12-07: 1/3 setups taken, 1 loser (12:20 NIFTY08DEC25750PE SHORT -Rs 1,376, reversed
+  before T1, 1 day to expiry); journal.csv now 12 trades/8 days, net Rs -3,996, win rate 25%,
+  worst day Rs -2,987. Straddle: DTE 1 -Rs 3,427/lot, DTE 8 +Rs 2,630/lot; running total 58
+  day×expiry samples, net +Rs 51,697/lot, 39/58 green (67%), worst day still -Rs 8,191
+  (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions.

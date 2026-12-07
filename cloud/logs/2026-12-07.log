@@ -67,3 +67,4 @@
 2026-12-07 08:55:06,829 INFO NIFTY | market: bullish day: 25738.4 above open 25726.9 and prev close 25698.9 | chart: no setup: close 25738.4 inside 25738.4-25763.8, rsi 45, ema9/21 25747.2/25748.8
 2026-12-07 09:00:06,930 INFO risk gate: outside entry window
 2026-12-07 13:21:22,067 INFO market closed for today
+2026-12-07 14:15:09,269 INFO market closed for today

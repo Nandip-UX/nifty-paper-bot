@@ -374,3 +374,17 @@
   worst day Rs -2,987. Straddle: DTE 1 -Rs 3,427/lot, DTE 8 +Rs 2,630/lot; running total 58
   day×expiry samples, net +Rs 51,697/lot, 39/58 green (67%), worst day still -Rs 8,191
   (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions.
+
+## 2026-12-08
+
+- No-setup day, 0/3 entries (bullish trend all session, price stayed inside the breakout
+  band, no risk-agent rejections needed); journal.csv unchanged at 12 trades/8 days, net Rs
+  -3,996, win rate 25%, worst day Rs -2,987. Real-price straddle: DTE 0 (own expiry) strike
+  25900: +Rs 2,113/lot (CE stopped 09:30, PE held); DTE 7 (expiry 12-15) strike 25950: -Rs
+  1,597/lot (CE stopped 10:15, PE held). Running total now 60 day×expiry samples, net +Rs
+  50,994/lot, 40/60 green (67%); worst day still -Rs 8,191/lot (2026-11-26). Note: lab.py's
+  recalculation with 2026-12-07's now-complete option data moved that day's DTE-1 result from
+  -Rs 3,427 to -Rs 4,799/lot vs the prior entry — later full-day data revises earlier same-day
+  estimates; cumulative totals above are current. FINAL_REPORT.md already filed on 2026-11-23;
+  no change to its conclusions. Sample size still not yet meaningful per DTE bucket (2-7 days
+  each).

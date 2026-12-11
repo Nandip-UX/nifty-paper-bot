@@ -1,0 +1,37 @@
+2026-12-11 03:30:03,369 WARNING research unavailable (No module named 'anthropic'): trading on price action alone
+2026-12-11 03:30:03,471 INFO balance Rs 150,000 | mode paper | broker yahoo | indices ['NIFTY']
+2026-12-11 03:50:03,611 INFO risk gate: outside entry window
+2026-12-11 04:00:03,960 INFO NIFTY | market: mixed day: 25667.9 between open 25590.3 and prev close 25722.4 | chart: opening range forming
+2026-12-11 04:05:04,155 INFO NIFTY | market: mixed day: 25692.1 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25692.1 inside 25551.6-25680.3, rsi 40, ema9/21 25694.3/25726.6
+2026-12-11 04:10:04,305 INFO NIFTY | market: mixed day: 25697.8 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25697.8 inside 25551.6-25724.8, rsi 42, ema9/21 25695.0/25724.0
+2026-12-11 04:15:04,465 INFO NIFTY | market: mixed day: 25711.8 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25711.8 inside 25551.6-25724.8, rsi 45, ema9/21 25698.3/25722.9
+2026-12-11 04:20:04,659 INFO NIFTY | market: mixed day: 25718.5 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25718.5 inside 25551.6-25728.8, rsi 47, ema9/21 25702.4/25722.5
+2026-12-11 04:25:04,860 INFO NIFTY | market: bullish day: 25734.7 above open 25590.3 and prev close 25722.4 | chart: no setup: close 25734.7 inside 25617.8-25735.8, rsi 50, ema9/21 25708.8/25723.6
+2026-12-11 04:30:05,020 INFO NIFTY | market: bullish day: 25741.3 above open 25590.3 and prev close 25722.4 | chart: no setup: close 25741.3 inside 25617.8-25735.8, rsi 52, ema9/21 25715.3/25725.2
+2026-12-11 04:35:05,179 INFO NIFTY | market: bullish day: 25727.3 above open 25590.3 and prev close 25722.4 | chart: no setup: close 25727.3 inside 25664.4-25754.4, rsi 48, ema9/21 25717.7/25725.4
+2026-12-11 04:40:05,380 INFO NIFTY | market: bullish day: 25744.2 above open 25590.3 and prev close 25722.4 | chart: no setup: close 25744.2 inside 25679.8-25754.4, rsi 52, ema9/21 25723.0/25727.1
+2026-12-11 04:45:05,549 INFO NIFTY | market: mixed day: 25706.8 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25706.8 inside 25695.9-25754.4, rsi 44, ema9/21 25719.8/25725.3
+2026-12-11 04:50:05,703 INFO NIFTY | market: mixed day: 25704.8 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25704.8 inside 25699.4-25754.4, rsi 44, ema9/21 25716.8/25723.4
+2026-12-11 04:55:05,862 INFO NIFTY | market: mixed day: 25678.9 between open 25590.3 and prev close 25722.4 | chart: SHORT NIFTY: close 25678.9 broke 30-min low 25679.8, ema9<ema21 trend, rsi 39, atr 32.3, PDH/PDL/PDC 26008/25704/25722
+2026-12-11 05:00:06,022 INFO NIFTY | market: mixed day: 25671.5 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25671.5 inside 25678.7-25754.4, rsi 38, ema9/21 25701.7/25715.0
+2026-12-11 05:05:06,172 INFO NIFTY | market: mixed day: 25660.3 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25660.3 inside 25669.2-25751.9, rsi 36, ema9/21 25693.4/25710.0
+2026-12-11 05:10:06,334 INFO NIFTY | market: mixed day: 25660.7 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25660.7 inside 25656.9-25751.9, rsi 36, ema9/21 25686.9/25705.5
+2026-12-11 05:15:06,535 INFO NIFTY | market: mixed day: 25646.9 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25646.9 inside 25646.3-25744.3, rsi 34, ema9/21 25678.9/25700.2
+2026-12-11 05:20:06,693 INFO NIFTY | market: mixed day: 25639.0 between open 25590.3 and prev close 25722.4 | chart: SHORT NIFTY: close 25639.0 broke 30-min low 25646.3, ema9<ema21 trend, rsi 32, atr 28.7, PDH/PDL/PDC 26008/25704/25722
+2026-12-11 05:25:06,865 INFO NIFTY | market: mixed day: 25642.4 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25642.4 inside 25633.4-25713.3, rsi 34, ema9/21 25665.2/25689.9
+2026-12-11 05:30:07,058 INFO NIFTY | market: mixed day: 25671.1 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25671.1 inside 25633.0-25687.4, rsi 43, ema9/21 25666.4/25688.2
+2026-12-11 05:35:07,219 INFO NIFTY | market: mixed day: 25691.0 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25691.0 inside 25633.0-25685.7, rsi 48, ema9/21 25671.3/25688.5
+2026-12-11 05:40:07,387 INFO NIFTY | market: mixed day: 25677.9 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25677.9 inside 25633.0-25691.0, rsi 45, ema9/21 25672.6/25687.5
+2026-12-11 05:45:07,543 INFO NIFTY | market: mixed day: 25640.4 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25640.4 inside 25633.0-25691.9, rsi 38, ema9/21 25666.2/25683.2
+2026-12-11 05:50:07,701 INFO NIFTY | market: mixed day: 25665.3 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25665.3 inside 25633.0-25691.9, rsi 44, ema9/21 25666.0/25681.6
+2026-12-11 05:55:07,885 INFO NIFTY | market: mixed day: 25647.6 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25647.6 inside 25633.0-25691.9, rsi 41, ema9/21 25662.3/25678.5
+2026-12-11 06:00:08,052 INFO NIFTY | market: mixed day: 25666.2 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25666.2 inside 25633.2-25691.9, rsi 46, ema9/21 25663.1/25677.4
+2026-12-11 06:05:03,254 INFO NIFTY | market: mixed day: 25659.8 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25659.8 inside 25633.2-25691.9, rsi 44, ema9/21 25662.4/25675.8
+2026-12-11 06:10:03,431 INFO NIFTY | market: mixed day: 25662.6 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25662.6 inside 25633.2-25691.9, rsi 45, ema9/21 25662.5/25674.6
+2026-12-11 06:15:03,592 INFO NIFTY | market: mixed day: 25697.4 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25697.4 inside 25633.2-25678.2, rsi 53, ema9/21 25669.5/25676.7
+2026-12-11 06:20:03,748 INFO NIFTY | market: mixed day: 25690.1 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25690.1 inside 25633.2-25701.7, rsi 51, ema9/21 25673.6/25677.9
+2026-12-11 06:25:03,905 INFO NIFTY | market: mixed day: 25704.0 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25704.0 inside 25647.1-25708.9, rsi 55, ema9/21 25679.7/25680.2
+2026-12-11 06:30:04,095 INFO NIFTY | market: mixed day: 25690.9 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25690.9 inside 25647.6-25710.9, rsi 51, ema9/21 25681.9/25681.2
+2026-12-11 06:35:04,261 INFO NIFTY | market: mixed day: 25699.4 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25699.4 inside 25657.2-25710.9, rsi 53, ema9/21 25685.4/25682.9
+2026-12-11 06:40:04,426 INFO NIFTY | market: mixed day: 25702.7 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25702.7 inside 25657.2-25710.9, rsi 54, ema9/21 25688.9/25684.7
+2026-12-11 06:45:04,575 INFO NIFTY | market: mixed day: 25690.9 between open 25590.3 and prev close 25722.4 | chart: no setup: close 25690.9 inside 25661.1-25710.9, rsi 51, ema9/21 25689.3/25685.2

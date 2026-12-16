@@ -12,3 +12,4 @@
 2026-12-16 04:40:06,829 INFO NIFTY | market: bearish day: 25773.7 below open 25791.2 and prev close 25939.6 | chart: no setup: close 25773.7 inside 25695.8-25813.1, rsi 34, ema9/21 25776.4/25825.3
 2026-12-16 04:45:07,162 INFO NIFTY | market: bearish day: 25749.1 below open 25791.2 and prev close 25939.6 | chart: no setup: close 25749.1 inside 25695.8-25785.8, rsi 31, ema9/21 25770.9/25818.4
 2026-12-16 04:50:07,382 INFO NIFTY | market: bearish day: 25786.2 below open 25791.2 and prev close 25939.6 | chart: no setup: close 25786.2 inside 25695.8-25785.8, rsi 41, ema9/21 25774.0/25815.5
+2026-12-16 14:20:48,091 INFO market closed for today

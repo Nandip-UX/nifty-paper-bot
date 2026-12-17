@@ -54,3 +54,4 @@
 2026-12-17 07:31:47,100 INFO CLOSED NIFTY22DEC25600CE net Rs -1,280 | day Rs -2,734
 2026-12-17 07:35:07,259 INFO risk gate: 2 losses in a row, done for the day
 2026-12-17 09:00:05,118 INFO risk gate: outside entry window
+2026-12-17 09:46:51,668 INFO market closed for today

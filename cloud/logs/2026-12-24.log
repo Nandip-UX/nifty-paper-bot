@@ -62,3 +62,4 @@
 2026-12-24 08:10:04,934 INFO risk gate: a position is already open
 2026-12-24 09:36:03,003 INFO EXIT NIFTY29DEC25350PE x1 lots @ 182.57 (EOD square-off) Rs -65
 2026-12-24 09:36:03,003 INFO CLOSED NIFTY29DEC25350PE net Rs -65 | day Rs -1,248
+2026-12-24 10:19:30,689 INFO market closed for today

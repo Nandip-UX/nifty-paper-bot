@@ -436,3 +436,7 @@
 ## 2026-12-24
 
 - 2026-12-24: normal session, 2/3 setups taken, both losers (12:40 NIFTY29DEC25350PE SHORT -Rs 1,183, REVERSED BEFORE T1 — was up +0.4R then reversed to stop, T1 never reached; 13:35 same contract SHORT -Rs 65, NO FOLLOW-THROUGH, closed at EOD square-off; 2 further SHORTs on NIFTY29DEC25450PE rejected on risk budget/cash limit), day net -Rs 1,248; journal.csv now 27 trades/17 days, net Rs -2,517, win rate 30%, green days 7/17, worst day still Rs -2,987. Real-price straddle: DTE 5 (expiry 12-29) strike 25450: +Rs 1,957/lot (CE held, PE stopped 10:00); DTE 12 (expiry 01-05) strike 25500: +Rs 640/lot (CE held, PE stopped 10:20). Running total now 84 day×expiry samples, net +Rs 57,210/lot, 55/84 green (65%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions. Sample size still not yet meaningful per DTE bucket (2-9 days each).
+
+## 2026-12-25
+
+- 2026-12-25: NSE holiday (Christmas) — bot correctly logged "no candles today", no options CSV, nothing new to review. journal.csv unchanged at 27 trades/17 days, net Rs -2,517, win rate 30%, green days 7/17, worst day still Rs -2,987. Real-price straddle totals unchanged: 84 day×expiry samples, net +Rs 57,210/lot, 55/84 green (65%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions.

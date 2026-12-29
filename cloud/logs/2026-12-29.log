@@ -1,0 +1,35 @@
+2026-12-29 03:47:15,801 WARNING research unavailable (No module named 'anthropic'): trading on price action alone
+2026-12-29 03:47:15,893 INFO balance Rs 150,000 | mode paper | broker yahoo | indices ['NIFTY']
+2026-12-29 03:50:05,971 INFO risk gate: outside entry window
+2026-12-29 04:00:06,241 INFO NIFTY | market: bearish day: 25330.8 below open 25398.8 and prev close 25351.9 | chart: opening range forming
+2026-12-29 04:05:06,375 INFO NIFTY | market: mixed day: 25373.2 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25373.2 inside 25293.3-25398.8, rsi 63, ema9/21 25342.3/25334.5
+2026-12-29 04:10:06,552 INFO NIFTY | market: mixed day: 25387.6 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25387.6 inside 25293.3-25398.8, rsi 66, ema9/21 25351.3/25339.3
+2026-12-29 04:15:06,691 INFO NIFTY | market: mixed day: 25390.8 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25390.8 inside 25293.3-25398.8, rsi 67, ema9/21 25359.2/25344.0
+2026-12-29 04:20:06,833 INFO NIFTY | market: bullish day: 25416.8 above open 25398.8 and prev close 25351.9 | chart: LONG NIFTY: close 25416.8 broke 30-min high 25398.8, ema9>ema21 trend, rsi 72, atr 26.2, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 04:20:06,892 INFO F&O: NIFTY05JAN25350CE @ 239.92 | risk: APPROVED 1 lot(s) x 65: max loss ~Rs 1,380, T1 ~Rs 1,837, T2 ~Rs 3,675
+2026-12-29 04:20:06,892 INFO ENTRY #1 NIFTY05JAN25350CE x1 lots @ 240.64 | index SL 25385.3 T1 25463.9 T2 25511.0 | LONG NIFTY: close 25416.8 broke 30-min high 25398.8, ema9>ema21 trend, rsi 72, atr 26.2, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 04:25:03,401 INFO risk gate: a position is already open
+2026-12-29 04:32:15,663 INFO EXIT NIFTY05JAN25350CE x1 lots @ 217.05 (stop loss) Rs -1,616
+2026-12-29 04:32:15,663 INFO CLOSED NIFTY05JAN25350CE net Rs -1,616 | day Rs -1,616
+2026-12-29 04:35:05,791 INFO NIFTY | market: mixed day: 25377.8 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25377.8 inside 25332.2-25428.8, rsi 57, ema9/21 25381.4/25361.3
+2026-12-29 04:40:05,926 INFO NIFTY | market: mixed day: 25387.1 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25387.1 inside 25357.6-25428.8, rsi 59, ema9/21 25383.4/25364.1
+2026-12-29 04:45:06,064 INFO NIFTY | market: mixed day: 25365.4 between open 25398.8 and prev close 25351.9 | chart: no setup: close 25365.4 inside 25371.5-25428.8, rsi 52, ema9/21 25379.8/25364.2
+2026-12-29 04:50:06,197 INFO NIFTY | market: bearish day: 25346.6 below open 25398.8 and prev close 25351.9 | chart: no setup: close 25346.6 inside 25361.6-25428.8, rsi 47, ema9/21 25373.1/25362.6
+2026-12-29 04:55:06,333 INFO NIFTY | market: bearish day: 25336.2 below open 25398.8 and prev close 25351.9 | chart: no setup: close 25336.2 inside 25337.4-25428.8, rsi 44, ema9/21 25365.8/25360.2
+2026-12-29 05:00:06,470 INFO NIFTY | market: bearish day: 25338.8 below open 25398.8 and prev close 25351.9 | chart: no setup: close 25338.8 inside 25334.6-25412.8, rsi 45, ema9/21 25360.4/25358.3
+2026-12-29 05:05:06,609 INFO NIFTY | market: bearish day: 25323.0 below open 25398.8 and prev close 25351.9 | chart: SHORT NIFTY: close 25323.0 broke 30-min low 25333.9, ema9<ema21 trend, rsi 41, atr 24.4, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 05:05:06,663 INFO F&O: NIFTY05JAN25350PE @ 180.69 | risk: APPROVED 1 lot(s) x 65: max loss ~Rs 1,291, T1 ~Rs 1,716, T2 ~Rs 3,431
+2026-12-29 05:05:06,663 INFO ENTRY #2 NIFTY05JAN25350PE x1 lots @ 181.23 | index SL 25352.3 T1 25279.0 T2 25235.0 | SHORT NIFTY: close 25323.0 broke 30-min low 25333.9, ema9<ema21 trend, rsi 41, atr 24.4, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 05:10:03,132 INFO risk gate: a position is already open
+2026-12-29 05:55:37,318 INFO T1 reached on NIFTY: stop moved to breakeven 25323.0
+2026-12-29 06:45:23,018 INFO EXIT NIFTY05JAN25350PE x1 lots @ 229.04 (target 2) Rs 3,028
+2026-12-29 06:45:23,018 INFO CLOSED NIFTY05JAN25350PE net Rs 3,028 | day Rs 1,412
+2026-12-29 06:50:03,155 INFO NIFTY | market: bearish day: 25225.4 below open 25398.8 and prev close 25351.9 | chart: SHORT NIFTY: close 25225.4 broke 30-min low 25235.2, ema9<ema21 trend, rsi 25, atr 19.4, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 06:50:03,207 INFO F&O: NIFTY05JAN25300PE @ 206.66 | risk: APPROVED 1 lot(s) x 65: max loss ~Rs 1,033, T1 ~Rs 1,365, T2 ~Rs 2,730
+2026-12-29 06:50:03,207 INFO ENTRY #3 NIFTY05JAN25300PE x1 lots @ 207.28 | index SL 25248.8 T1 25190.5 T2 25155.5 | SHORT NIFTY: close 25225.4 broke 30-min low 25235.2, ema9<ema21 trend, rsi 25, atr 19.4, PDH/PDL/PDC 25374/25164/25352
+2026-12-29 06:55:04,631 INFO risk gate: a position is already open
+2026-12-29 07:32:26,758 INFO T1 reached on NIFTY: stop moved to breakeven 25225.4
+2026-12-29 08:05:06,788 INFO EXIT NIFTY05JAN25300PE x1 lots @ 219.20 (trend fading after T1) Rs 694
+2026-12-29 08:05:06,788 INFO CLOSED NIFTY05JAN25300PE net Rs 694 | day Rs 2,107
+2026-12-29 08:05:06,789 INFO risk gate: daily cap of 3 trades reached
+2026-12-29 09:00:07,774 INFO risk gate: outside entry window

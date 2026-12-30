@@ -58,3 +58,4 @@
 2026-12-30 08:55:06,114 INFO NIFTY | market: bearish day: 25100.9 below open 25322.3 and prev close 25223.3 | chart: no setup: close 25100.9 inside 25061.2-25130.4, rsi 40, ema9/21 25093.1/25115.6
 2026-12-30 09:00:06,203 INFO risk gate: outside entry window
 2026-12-30 10:42:54,837 INFO market closed for today
+2026-12-30 11:16:35,509 INFO market closed for today

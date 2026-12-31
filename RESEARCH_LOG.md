@@ -452,3 +452,7 @@
 ## 2026-12-30
 
 - 2026-12-30: normal session, 1/3 setups taken, 1 winner (12:20 NIFTY05JAN25250PE SHORT +Rs 3,742, broke out and ran to T2, worst point -0.0R; 1 SHORT chart setup rejected against bullish bias), day net +Rs 3,742; journal.csv now 32 trades/20 days, net Rs 2,119, win rate 34%, green days 9/20, worst day still Rs -2,987. Real-price straddle: DTE 6 (expiry 01-05) strike 25450: -Rs 5,980/lot (CE stopped 09:30, PE stopped 10:55 — both legs stopped); DTE 13 (expiry 01-12) strike 25500: +Rs 4,294/lot (CE held, PE stopped 11:05). Running total now 90 day×expiry samples, net +Rs 57,821/lot, 59/90 green (66%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions. Sample size still not yet meaningful per DTE bucket (2-10 days each).
+
+## 2026-12-31
+
+- 2026-12-31: normal session, 1/3 setups taken, 1 winner (14:15 NIFTY05JAN25100CE LONG +Rs 2,266, EOD square-off, best +1.8R); journal.csv now 33 trades/21 days, net Rs 4,385, win rate 36%, green days 10/21, worst day still Rs -2,987. Real-price straddle: DTE 5 (expiry 01-05) strike 25100: +Rs 2,784/lot (CE stopped 09:20, PE held); DTE 12 (expiry 01-12) strike 25150: +Rs 1,387/lot (CE stopped 13:00, PE held). Running total now 92 day×expiry samples, net +Rs 61,741/lot, 61/92 green (66%); worst day still -Rs 8,191/lot (2026-11-26). FINAL_REPORT.md already filed on 2026-11-23; no change to its conclusions. Sample size still not yet meaningful per DTE bucket (2-10 days each).

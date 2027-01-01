@@ -1,0 +1,68 @@
+2027-01-01 03:46:46,879 WARNING research unavailable (No module named 'anthropic'): trading on price action alone
+2027-01-01 03:46:47,098 INFO balance Rs 150,000 | mode paper | broker yahoo | indices ['NIFTY']
+2027-01-01 03:50:07,401 INFO risk gate: outside entry window
+2027-01-01 04:00:08,058 INFO NIFTY | market: bearish day: 25204.4 below open 25206.3 and prev close 25258.8 | chart: opening range forming
+2027-01-01 04:05:03,406 INFO NIFTY | market: bearish day: 25190.1 below open 25206.3 and prev close 25258.8 | chart: no setup: close 25190.1 inside 25139.2-25218.1, rsi 48, ema9/21 25211.6/25203.3
+2027-01-01 04:10:03,957 INFO NIFTY | market: bearish day: 25199.3 below open 25206.3 and prev close 25258.8 | chart: no setup: close 25199.3 inside 25139.2-25218.1, rsi 51, ema9/21 25209.1/25202.9
+2027-01-01 04:15:04,291 INFO NIFTY | market: bearish day: 25183.8 below open 25206.3 and prev close 25258.8 | chart: no setup: close 25183.8 inside 25139.2-25218.1, rsi 47, ema9/21 25204.1/25201.2
+2027-01-01 04:20:04,670 INFO NIFTY | market: mixed day: 25224.6 between open 25206.3 and prev close 25258.8 | chart: LONG skipped: prior-day level 25275.4 sits before T1
+2027-01-01 04:25:04,964 INFO NIFTY | market: mixed day: 25247.6 between open 25206.3 and prev close 25258.8 | chart: LONG skipped: prior-day level 25275.4 sits before T1
+2027-01-01 04:30:05,562 INFO NIFTY | market: mixed day: 25242.2 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25242.2 inside 25169.3-25262.6, rsi 59, ema9/21 25221.3/25210.5
+2027-01-01 04:35:05,863 INFO NIFTY | market: mixed day: 25240.1 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25240.1 inside 25169.3-25262.6, rsi 59, ema9/21 25225.0/25213.2
+2027-01-01 04:40:06,380 INFO NIFTY | market: bullish day: 25275.3 above open 25206.3 and prev close 25258.8 | chart: LONG skipped: prior-day level 25275.4 sits before T1
+2027-01-01 04:45:06,720 INFO NIFTY | market: mixed day: 25240.3 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25240.3 inside 25178.2-25275.9, rsi 56, ema9/21 25236.1/25220.8
+2027-01-01 04:50:07,082 INFO NIFTY | market: mixed day: 25250.2 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25250.2 inside 25178.2-25293.6, rsi 58, ema9/21 25239.0/25223.5
+2027-01-01 04:55:07,425 INFO NIFTY | market: mixed day: 25252.0 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25252.0 inside 25218.7-25293.6, rsi 58, ema9/21 25241.6/25226.1
+2027-01-01 05:00:07,775 INFO NIFTY | market: bullish day: 25275.4 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25275.4 inside 25223.3-25293.6, rsi 62, ema9/21 25248.3/25230.6
+2027-01-01 05:05:08,099 INFO NIFTY | market: bullish day: 25284.7 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25284.7 inside 25226.8-25293.6, rsi 64, ema9/21 25255.6/25235.5
+2027-01-01 05:10:03,520 INFO NIFTY | market: bullish day: 25278.7 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25278.7 inside 25235.6-25293.6, rsi 62, ema9/21 25260.2/25239.4
+2027-01-01 05:15:03,906 INFO NIFTY | market: bullish day: 25282.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25282.2 inside 25235.6-25293.6, rsi 63, ema9/21 25264.6/25243.3
+2027-01-01 05:20:04,241 INFO NIFTY | market: bullish day: 25285.7 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25285.7 inside 25238.4-25293.2, rsi 63, ema9/21 25268.8/25247.1
+2027-01-01 05:25:04,561 INFO NIFTY | market: bullish day: 25260.6 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25260.6 inside 25238.4-25294.3, rsi 55, ema9/21 25267.2/25248.4
+2027-01-01 05:30:04,923 INFO NIFTY | market: bullish day: 25287.8 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25287.8 inside 25243.1-25294.3, rsi 61, ema9/21 25271.3/25251.9
+2027-01-01 05:35:05,269 INFO NIFTY | market: bullish day: 25278.4 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25278.4 inside 25254.8-25294.3, rsi 58, ema9/21 25272.7/25254.4
+2027-01-01 05:40:05,616 INFO NIFTY | market: bullish day: 25285.6 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25285.6 inside 25254.8-25294.3, rsi 60, ema9/21 25275.3/25257.2
+2027-01-01 05:45:05,971 INFO NIFTY | market: bullish day: 25293.3 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25293.3 inside 25254.8-25294.3, rsi 61, ema9/21 25278.9/25260.5
+2027-01-01 05:50:06,327 INFO NIFTY | market: bullish day: 25297.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25297.2 inside 25254.8-25306.5, rsi 62, ema9/21 25282.6/25263.8
+2027-01-01 05:55:06,708 INFO NIFTY | market: bullish day: 25297.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25297.9 inside 25254.8-25316.4, rsi 62, ema9/21 25285.6/25266.9
+2027-01-01 06:00:07,125 INFO NIFTY | market: bullish day: 25283.8 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25283.8 inside 25254.8-25316.4, rsi 57, ema9/21 25285.3/25268.4
+2027-01-01 06:05:07,499 INFO NIFTY | market: bullish day: 25282.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25282.9 inside 25274.9-25316.4, rsi 57, ema9/21 25284.8/25269.8
+2027-01-01 06:10:07,853 INFO NIFTY | market: bullish day: 25283.7 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25283.7 inside 25259.8-25316.4, rsi 57, ema9/21 25284.6/25271.0
+2027-01-01 06:15:08,199 INFO NIFTY | market: bullish day: 25275.8 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25275.8 inside 25259.8-25316.4, rsi 54, ema9/21 25282.8/25271.5
+2027-01-01 06:20:03,500 INFO NIFTY | market: bullish day: 25287.5 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25287.5 inside 25259.8-25316.4, rsi 58, ema9/21 25283.8/25272.9
+2027-01-01 06:25:03,842 INFO NIFTY | market: bullish day: 25288.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25288.2 inside 25259.8-25309.5, rsi 58, ema9/21 25284.7/25274.3
+2027-01-01 06:30:04,176 INFO NIFTY | market: bullish day: 25284.1 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25284.1 inside 25259.8-25299.9, rsi 56, ema9/21 25284.5/25275.2
+2027-01-01 06:35:04,540 INFO NIFTY | market: bullish day: 25282.3 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25282.3 inside 25259.8-25295.9, rsi 55, ema9/21 25284.1/25275.9
+2027-01-01 06:40:04,874 INFO NIFTY | market: bullish day: 25299.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25299.9 inside 25271.3-25295.9, rsi 61, ema9/21 25287.3/25278.0
+2027-01-01 06:45:05,195 INFO NIFTY | market: bullish day: 25301.6 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25301.6 inside 25272.7-25314.8, rsi 62, ema9/21 25290.1/25280.2
+2027-01-01 06:50:05,514 INFO NIFTY | market: bullish day: 25312.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25312.9 inside 25272.7-25314.8, rsi 65, ema9/21 25294.7/25283.2
+2027-01-01 06:55:05,858 INFO NIFTY | market: bullish day: 25312.7 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25312.7 inside 25272.7-25315.6, rsi 65, ema9/21 25298.3/25285.8
+2027-01-01 07:00:06,281 INFO NIFTY | market: bullish day: 25307.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25307.2 inside 25272.7-25326.8, rsi 62, ema9/21 25300.1/25287.8
+2027-01-01 07:05:06,727 INFO NIFTY | market: bullish day: 25312.1 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25312.1 inside 25272.7-25326.8, rsi 64, ema9/21 25302.5/25290.0
+2027-01-01 07:10:07,104 INFO NIFTY | market: bullish day: 25310.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25310.9 inside 25279.1-25326.8, rsi 63, ema9/21 25304.2/25291.9
+2027-01-01 07:15:07,462 INFO NIFTY | market: bullish day: 25318.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25318.2 inside 25294.4-25326.8, rsi 65, ema9/21 25307.0/25294.3
+2027-01-01 07:20:07,811 INFO NIFTY | market: bullish day: 25323.0 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25323.0 inside 25296.8-25326.8, rsi 67, ema9/21 25310.2/25296.9
+2027-01-01 07:25:08,153 INFO NIFTY | market: bullish day: 25332.8 above open 25206.3 and prev close 25258.8 | chart: LONG NIFTY: close 25332.8 broke 30-min high 25326.8, ema9>ema21 trend, rsi 70, atr 19.0, PDH/PDL/PDC 25275/25046/25259
+2027-01-01 07:25:08,255 INFO F&O: NIFTY05JAN25300CE @ 169.60 | risk: APPROVED 1 lot(s) x 65: max loss ~Rs 1,009, T1 ~Rs 1,332, T2 ~Rs 2,664
+2027-01-01 07:25:08,255 INFO ENTRY #1 NIFTY05JAN25300CE x1 lots @ 170.11 | index SL 25310.1 T1 25367.0 T2 25401.2 | LONG NIFTY: close 25332.8 broke 30-min high 25326.8, ema9>ema21 trend, rsi 70, atr 19.0, PDH/PDL/PDC 25275/25046/25259
+2027-01-01 07:29:46,623 INFO EXIT NIFTY05JAN25300CE x1 lots @ 155.54 (stop loss) Rs -1,020
+2027-01-01 07:29:46,624 INFO CLOSED NIFTY05JAN25300CE net Rs -1,020 | day Rs -1,020
+2027-01-01 07:30:06,832 INFO NIFTY | market: bullish day: 25305.4 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25305.4 inside 25296.8-25334.3, rsi 55, ema9/21 25312.8/25300.6
+2027-01-01 07:35:07,218 INFO NIFTY | market: bullish day: 25303.8 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25303.8 inside 25296.8-25334.3, rsi 54, ema9/21 25311.0/25300.9
+2027-01-01 07:40:07,550 INFO NIFTY | market: bullish day: 25310.5 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25310.5 inside 25297.3-25334.3, rsi 57, ema9/21 25310.9/25301.8
+2027-01-01 07:45:07,884 INFO NIFTY | market: bullish day: 25313.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25313.9 inside 25297.3-25334.3, rsi 58, ema9/21 25311.5/25302.9
+2027-01-01 07:50:08,273 INFO NIFTY | market: bullish day: 25329.9 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25329.9 inside 25297.3-25334.3, rsi 64, ema9/21 25315.2/25305.4
+2027-01-01 07:55:03,598 INFO NIFTY | market: bullish day: 25325.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25325.2 inside 25297.3-25335.1, rsi 61, ema9/21 25317.2/25307.2
+2027-01-01 08:00:03,941 INFO NIFTY | market: bullish day: 25330.2 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25330.2 inside 25297.3-25339.8, rsi 63, ema9/21 25319.8/25309.3
+2027-01-01 08:05:04,282 INFO NIFTY | market: bullish day: 25285.5 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25285.5 inside 25297.3-25339.8, rsi 44, ema9/21 25313.0/25307.1
+2027-01-01 08:10:04,626 INFO NIFTY | market: bullish day: 25279.8 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25279.8 inside 25277.4-25339.8, rsi 42, ema9/21 25306.3/25304.6
+2027-01-01 08:15:04,985 INFO NIFTY | market: bullish day: 25270.0 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25270.0 inside 25277.4-25339.8, rsi 39, ema9/21 25299.1/25301.5
+2027-01-01 08:20:05,330 INFO NIFTY | market: mixed day: 25233.1 between open 25206.3 and prev close 25258.8 | chart: SHORT NIFTY: close 25233.1 broke 30-min low 25268.8, ema9<ema21 trend, rsi 31, atr 23.6, PDH/PDL/PDC 25275/25046/25259
+2027-01-01 08:25:05,663 INFO NIFTY | market: mixed day: 25231.7 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25231.7 inside 25226.0-25339.8, rsi 31, ema9/21 25275.0/25289.5
+2027-01-01 08:30:06,067 INFO NIFTY | market: mixed day: 25255.8 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25255.8 inside 25223.4-25336.1, rsi 40, ema9/21 25271.2/25286.4
+2027-01-01 08:35:06,447 INFO NIFTY | market: mixed day: 25258.6 between open 25206.3 and prev close 25258.8 | chart: no setup: close 25258.6 inside 25223.4-25332.8, rsi 41, ema9/21 25268.7/25283.9
+2027-01-01 08:40:06,818 INFO NIFTY | market: bullish day: 25261.6 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25261.6 inside 25223.4-25302.0, rsi 42, ema9/21 25267.2/25281.9
+2027-01-01 08:45:07,190 INFO NIFTY | market: bullish day: 25264.1 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25264.1 inside 25223.4-25299.6, rsi 43, ema9/21 25266.6/25280.2
+2027-01-01 08:50:07,530 INFO NIFTY | market: bullish day: 25266.4 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25266.4 inside 25223.4-25272.1, rsi 44, ema9/21 25266.6/25279.0
+2027-01-01 08:55:07,934 INFO NIFTY | market: bullish day: 25266.4 above open 25206.3 and prev close 25258.8 | chart: no setup: close 25266.4 inside 25223.4-25271.6, rsi 44, ema9/21 25266.5/25277.8
+2027-01-01 09:00:08,172 INFO risk gate: outside entry window
